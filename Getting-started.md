@@ -28,6 +28,6 @@ allprojects {
 2. Add the dependency.
 ```
 dependencies {
-  implementation 'com.github.luisBazanDev:KitsAPI:Tag'
+  implementation 'com.github.luisBazanDev:KitsAPI:VERSION'
 }
 ```
