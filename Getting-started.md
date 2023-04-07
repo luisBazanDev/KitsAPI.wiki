@@ -30,4 +30,4 @@ allprojects {
 dependencies {
   implementation 'com.github.luisBazanDev:KitsAPI:Tag'
 }
-``
+```
