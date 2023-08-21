@@ -10,7 +10,7 @@ KitsAPI.getKit(kitName); // return a Kit object, can be null
 
 # Get kitsHelper
 ```java
-KitsAPI.getHelper(); // return a KitsHelper, it is the specific class for plugins that want to use the API in a formal way.
+KitsHelper; // It is the specific class for plugins that want to use the API in a formal way.
 ```
 
 # Get KitsNanager
