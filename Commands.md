@@ -9,10 +9,10 @@ Unlike 'set', what it does is try to place the items in the configured slots, if
 Permanently remove a kit from the configuration.<br>
 /kitsapi delete <kit-name> <player/all> - Permission `kitsapi.commands.kitsapi`
 
-Set permanent Kit to player or players.
+Set permanent Kit to player or players.<br>
 /kitsapi set-permanent <kit-name> <player/all> - Permission `kitsapi.commands.kitsapi`
 
-Clear permanent Kit of player or players.
+Clear permanent Kit of player or players.<br>
 /kitsapi clear-permanent <player/all> - Permission `kitsapi.commands.kitsapi`
 
 # Allow player sender commands
