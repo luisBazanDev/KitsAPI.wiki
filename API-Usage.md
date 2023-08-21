@@ -10,10 +10,47 @@ KitsAPI.getKit(kitName); // return a Kit object, can be null
 
 # Get kitsHelper
 ```java
-KitsHelper; // It is the specific class for plugins that want to use the API in a formal way.
+KitsHelper // It's the specific class for plugins that want to use the API in a formal way.
+```
+## Register kit as Plugin
+- plugin - String or Plugin class.
+- kit - Kit class.
+```java
+registerPluginKit(plugin, kit);
 ```
 
-# Get KitsNanager
+## Get kit as Plugin
+- plugin - String or Plugin class.
+- name - String class.
+* It's nullable
 ```java
-KitsAPI.getManager(); // return a KitsManager, it is a slightly more minimalist API compared to KitsHelper but both options are valid.
+getPluginKit(plugin, name);
+```
+
+## Resolve kit as Plugin
+- plugin - String or Plugin class.
+- name - String class.
+* If the kit does not exist, create one.
+```java
+resolvePluginKit(plugin, name);
+```
+
+## Get Plugin Kits Manager
+```java
+Kits.getKitManager(); // return a PluginKitsManager, It is a class to administer permanent kits to a player.
+```
+
+### Set permanent Kit
+- player - Player class.
+- kit - Kit class.
+* If this method is called two or more times, it will only rewrite the kit. In case you want to leave the player use cancelTrack().
+* The plugin will not stop trying to put the Kit to the player even if he disconnects, the only way is to use cancelTrack()
+```java
+setPermanentKit(player, kit);
+```
+
+### Cancel permanent Kit
+- player - Player class.
+```java
+cancelTrack(player);
 ```
