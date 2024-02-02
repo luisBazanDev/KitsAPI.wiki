@@ -41,7 +41,8 @@ KitsHelper.getPluginKit(plugin, name);
 KitsHelper.resolvePluginKit(plugin, name);
 ```
 
-## Get Plugin Kits Manager
+
+# Get Plugin Kits Manager
 ```java
 KitsAPI.getKitManager(); // return a PluginKitsManager, It is a class to administer permanent kits to a player.
 ```
