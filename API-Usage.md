@@ -16,13 +16,13 @@ KitsHelper // It's the specific class for plugins that want to use the API in a 
 - plugin - String or Plugin class.
 - kit - Kit class.
 ```java
-registerPluginKit(plugin, kit);
+KitsHelper.registerPluginKit(plugin, kit);
 ```
 
 ## Create Kit From Player
 - player - Player
 ```java
-createKitFromPlayer(player);
+KitsHelper.createKitFromPlayer(player);
 ```
 
 ## Get kit as Plugin
@@ -30,7 +30,7 @@ createKitFromPlayer(player);
 - name - String class.
 * It's nullable
 ```java
-getPluginKit(plugin, name);
+KitsHelper.getPluginKit(plugin, name);
 ```
 
 ## Resolve kit as Plugin
@@ -38,12 +38,12 @@ getPluginKit(plugin, name);
 - name - String class.
 * If the kit does not exist, create one.
 ```java
-resolvePluginKit(plugin, name);
+KitsHelper.resolvePluginKit(plugin, name);
 ```
 
 ## Get Plugin Kits Manager
 ```java
-Kits.getKitManager(); // return a PluginKitsManager, It is a class to administer permanent kits to a player.
+KitsAPI.getKitManager(); // return a PluginKitsManager, It is a class to administer permanent kits to a player.
 ```
 
 ### Set permanent Kit
@@ -52,11 +52,11 @@ Kits.getKitManager(); // return a PluginKitsManager, It is a class to administer
 * If this method is called two or more times, it will only rewrite the kit. In case you want to leave the player use cancelTrack().
 * The plugin will not stop trying to put the Kit to the player even if he disconnects, the only way is to use cancelTrack()
 ```java
-setPermanentKit(player, kit);
+pluginKitsManager.setPermanentKit(player, kit);
 ```
 
 ### Cancel permanent Kit
 - player - Player class.
 ```java
-cancelTrack(player);
+pluginKitsManager.cancelTrack(player);
 ```
