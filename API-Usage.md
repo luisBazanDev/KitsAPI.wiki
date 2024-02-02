@@ -19,6 +19,12 @@ KitsHelper // It's the specific class for plugins that want to use the API in a 
 registerPluginKit(plugin, kit);
 ```
 
+## Create Kit From Player
+- player - Player
+```java
+createKitFromPlayer(player);
+```
+
 ## Get kit as Plugin
 - plugin - String or Plugin class.
 - name - String class.
